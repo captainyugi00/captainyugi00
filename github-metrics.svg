@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="GitHub telemetry for captainyugi00: 10,106 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="GitHub telemetry for captainyugi00: 10,260 contributions in the last year">
 <style>
 .tm-t{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes tm-draw{from{stroke-dashoffset:851}}
+@keyframes tm-draw{from{stroke-dashoffset:850}}
 @keyframes tm-fade{from{opacity:0}}
 @keyframes tm-blink{0%,100%{opacity:1}50%{opacity:0}}
 #tm-spark-line{animation:tm-draw 1.4s ease-out .3s both}
@@ -33,16 +33,16 @@
 <rect x="38" y="135" width="400" height="22" rx="3" fill="#FFFFFF" fill-opacity="0.03"/>
 <text class="tm-t" x="46" y="78" font-size="14" fill="#8B949E">contributions</text>
 <text class="tm-t" x="168" y="78" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="78" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">10,106</tspan><tspan fill="#8B949E"> (last 365d)</tspan></text>
+<text class="tm-t" x="184" y="78" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">10,260</tspan><tspan fill="#8B949E"> (last 365d)</tspan></text>
 <text class="tm-t" x="46" y="102" font-size="14" fill="#8B949E">streak</text>
 <text class="tm-t" x="168" y="102" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="102" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">49d</tspan><tspan fill="#8B949E"> current</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">49d</tspan><tspan fill="#8B949E"> best</tspan></text>
+<text class="tm-t" x="184" y="102" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">50d</tspan><tspan fill="#8B949E"> current</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">50d</tspan><tspan fill="#8B949E"> best</tspan></text>
 <text class="tm-t" x="46" y="126" font-size="14" fill="#8B949E">commits</text>
 <text class="tm-t" x="168" y="126" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="126" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">5,978</tspan><tspan fill="#8B949E"> (yr)</tspan></text>
+<text class="tm-t" x="184" y="126" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">6,044</tspan><tspan fill="#8B949E"> (yr)</tspan></text>
 <text class="tm-t" x="46" y="150" font-size="14" fill="#8B949E">stars · repos</text>
 <text class="tm-t" x="168" y="150" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="150" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">6</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">20</tspan></text>
+<text class="tm-t" x="184" y="150" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">7</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">20</tspan></text>
 <text class="tm-t" x="46" y="174" font-size="14" fill="#8B949E">followers</text>
 <text class="tm-t" x="168" y="174" font-size="14" fill="#6E7681">:</text>
 <text class="tm-t" x="184" y="174" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">24</tspan></text>
@@ -51,34 +51,34 @@
 <text class="tm-t" x="470" y="64" font-size="11" fill="#6E7681">top languages</text>
 <text class="tm-t" x="470" y="88" font-size="12" fill="#C9D1D9">Go</text>
 <rect x="584" y="81" width="222" height="6" rx="3" fill="#1C2433"/>
-<rect x="584" y="81" width="95" height="6" rx="3" fill="#34D399" fill-opacity="1"/>
-<text class="tm-t" x="854" y="88" font-size="11" fill="#6E7681" text-anchor="end">42.8%</text>
+<rect x="584" y="81" width="102" height="6" rx="3" fill="#34D399" fill-opacity="1"/>
+<text class="tm-t" x="854" y="88" font-size="11" fill="#6E7681" text-anchor="end">45.8%</text>
 <text class="tm-t" x="470" y="108" font-size="12" fill="#C9D1D9">C#</text>
 <rect x="584" y="101" width="222" height="6" rx="3" fill="#1C2433"/>
-<rect x="584" y="101" width="49" height="6" rx="3" fill="#34D399" fill-opacity="0.85"/>
-<text class="tm-t" x="854" y="108" font-size="11" fill="#6E7681" text-anchor="end">21.9%</text>
+<rect x="584" y="101" width="46" height="6" rx="3" fill="#34D399" fill-opacity="0.85"/>
+<text class="tm-t" x="854" y="108" font-size="11" fill="#6E7681" text-anchor="end">20.7%</text>
 <text class="tm-t" x="470" y="128" font-size="12" fill="#C9D1D9">Swift</text>
 <rect x="584" y="121" width="222" height="6" rx="3" fill="#1C2433"/>
-<rect x="584" y="121" width="40" height="6" rx="3" fill="#34D399" fill-opacity="0.7"/>
-<text class="tm-t" x="854" y="128" font-size="11" fill="#6E7681" text-anchor="end">18%</text>
+<rect x="584" y="121" width="38" height="6" rx="3" fill="#34D399" fill-opacity="0.7"/>
+<text class="tm-t" x="854" y="128" font-size="11" fill="#6E7681" text-anchor="end">17%</text>
 <text class="tm-t" x="470" y="148" font-size="12" fill="#C9D1D9">Python</text>
 <rect x="584" y="141" width="222" height="6" rx="3" fill="#1C2433"/>
-<rect x="584" y="141" width="25" height="6" rx="3" fill="#34D399" fill-opacity="0.55"/>
-<text class="tm-t" x="854" y="148" font-size="11" fill="#6E7681" text-anchor="end">11.1%</text>
+<rect x="584" y="141" width="23" height="6" rx="3" fill="#34D399" fill-opacity="0.55"/>
+<text class="tm-t" x="854" y="148" font-size="11" fill="#6E7681" text-anchor="end">10.6%</text>
 <text class="tm-t" x="470" y="168" font-size="12" fill="#C9D1D9">HTML</text>
 <rect x="584" y="161" width="222" height="6" rx="3" fill="#1C2433"/>
-<rect x="584" y="161" width="9" height="6" rx="3" fill="#34D399" fill-opacity="0.42"/>
-<text class="tm-t" x="854" y="168" font-size="11" fill="#6E7681" text-anchor="end">3.9%</text>
+<rect x="584" y="161" width="8" height="6" rx="3" fill="#34D399" fill-opacity="0.42"/>
+<text class="tm-t" x="854" y="168" font-size="11" fill="#6E7681" text-anchor="end">3.7%</text>
 <text class="tm-t" x="470" y="188" font-size="12" fill="#C9D1D9">JavaScript</text>
 <rect x="584" y="181" width="222" height="6" rx="3" fill="#1C2433"/>
 <rect x="584" y="181" width="6" height="6" rx="3" fill="#34D399" fill-opacity="0.3"/>
-<text class="tm-t" x="854" y="188" font-size="11" fill="#6E7681" text-anchor="end">2.3%</text>
+<text class="tm-t" x="854" y="188" font-size="11" fill="#6E7681" text-anchor="end">2.2%</text>
 
 <!-- bottom strip: 52-week contribution sparkline -->
 <line x1="46" y1="256" x2="854" y2="256" stroke="#1C2433" stroke-width="1"/>
-<polygon id="tm-spark-area" points="46,254.99 61.84,255.61 77.69,255.88 93.53,255.94 109.37,255.9 125.22,255.63 141.06,254.41 156.9,254.8 172.75,254.66 188.59,252.99 204.43,252.6 220.27,254.27 236.12,250.24 251.96,250.93 267.8,246.57 283.65,250.76 299.49,254.08 315.33,255.38 331.18,254.64 347.02,255.42 362.86,254.84 378.71,253.01 394.55,254.84 410.39,254 426.24,251.96 442.08,254.02 457.92,252.84 473.76,252.02 489.61,254.47 505.45,254.23 521.29,255.42 537.14,254.78 552.98,251.61 568.82,255.83 584.67,255.92 600.51,256 616.35,255.94 632.2,255.3 648.04,255.22 663.88,255.26 679.73,251.21 695.57,249.98 711.41,251.52 727.25,255.34 743.1,253.73 758.94,250.95 774.78,248.97 790.63,235.68 806.47,246.76 822.31,218 838.16,236.53 854,241.79 854,256 46,256" fill="rgba(52,211,153,0.14)"/>
-<polyline id="tm-spark-line" points="46,254.99 61.84,255.61 77.69,255.88 93.53,255.94 109.37,255.9 125.22,255.63 141.06,254.41 156.9,254.8 172.75,254.66 188.59,252.99 204.43,252.6 220.27,254.27 236.12,250.24 251.96,250.93 267.8,246.57 283.65,250.76 299.49,254.08 315.33,255.38 331.18,254.64 347.02,255.42 362.86,254.84 378.71,253.01 394.55,254.84 410.39,254 426.24,251.96 442.08,254.02 457.92,252.84 473.76,252.02 489.61,254.47 505.45,254.23 521.29,255.42 537.14,254.78 552.98,251.61 568.82,255.83 584.67,255.92 600.51,256 616.35,255.94 632.2,255.3 648.04,255.22 663.88,255.26 679.73,251.21 695.57,249.98 711.41,251.52 727.25,255.34 743.1,253.73 758.94,250.95 774.78,248.97 790.63,235.68 806.47,246.76 822.31,218 838.16,236.53 854,241.79" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="851" stroke-dashoffset="0"/>
-<text class="tm-t" x="46" y="276" font-size="10.5" fill="#6E7681">10,106 contributions · last sync 2026-12-03 · auto-refreshed daily</text>
+<polygon id="tm-spark-area" points="46,254.99 61.84,255.61 77.69,255.88 93.53,255.94 109.37,255.9 125.22,255.63 141.06,254.41 156.9,254.8 172.75,254.66 188.59,252.99 204.43,252.6 220.27,254.27 236.12,250.24 251.96,250.93 267.8,246.57 283.65,250.76 299.49,254.08 315.33,255.38 331.18,254.64 347.02,255.42 362.86,254.84 378.71,253.01 394.55,254.84 410.39,254 426.24,251.96 442.08,254.02 457.92,252.84 473.76,252.02 489.61,254.47 505.45,254.23 521.29,255.42 537.14,254.78 552.98,251.61 568.82,255.83 584.67,255.92 600.51,256 616.35,255.94 632.2,255.3 648.04,255.22 663.88,255.26 679.73,251.21 695.57,249.98 711.41,251.52 727.25,255.34 743.1,253.73 758.94,250.95 774.78,248.97 790.63,235.68 806.47,246.76 822.31,218 838.16,236.53 854,238.61 854,256 46,256" fill="rgba(52,211,153,0.14)"/>
+<polyline id="tm-spark-line" points="46,254.99 61.84,255.61 77.69,255.88 93.53,255.94 109.37,255.9 125.22,255.63 141.06,254.41 156.9,254.8 172.75,254.66 188.59,252.99 204.43,252.6 220.27,254.27 236.12,250.24 251.96,250.93 267.8,246.57 283.65,250.76 299.49,254.08 315.33,255.38 331.18,254.64 347.02,255.42 362.86,254.84 378.71,253.01 394.55,254.84 410.39,254 426.24,251.96 442.08,254.02 457.92,252.84 473.76,252.02 489.61,254.47 505.45,254.23 521.29,255.42 537.14,254.78 552.98,251.61 568.82,255.83 584.67,255.92 600.51,256 616.35,255.94 632.2,255.3 648.04,255.22 663.88,255.26 679.73,251.21 695.57,249.98 711.41,251.52 727.25,255.34 743.1,253.73 758.94,250.95 774.78,248.97 790.63,235.68 806.47,246.76 822.31,218 838.16,236.53 854,238.61" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="850" stroke-dashoffset="0"/>
+<text class="tm-t" x="46" y="276" font-size="10.5" fill="#6E7681">10,260 contributions · last sync 2026-12-04 · auto-refreshed daily</text>
 </g>
 
 <!-- border -->

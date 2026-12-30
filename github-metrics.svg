@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="GitHub telemetry for captainyugi00: 12,035 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="GitHub telemetry for captainyugi00: 12,738 contributions in the last year">
 <style>
 .tm-t{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
-@keyframes tm-draw{from{stroke-dashoffset:867}}
+@keyframes tm-draw{from{stroke-dashoffset:872}}
 @keyframes tm-fade{from{opacity:0}}
 @keyframes tm-blink{0%,100%{opacity:1}50%{opacity:0}}
 #tm-spark-line{animation:tm-draw 1.4s ease-out .3s both}
@@ -33,13 +33,13 @@
 <rect x="38" y="135" width="400" height="22" rx="3" fill="#FFFFFF" fill-opacity="0.03"/>
 <text class="tm-t" x="46" y="78" font-size="14" fill="#8B949E">contributions</text>
 <text class="tm-t" x="168" y="78" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="78" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">12,035</tspan><tspan fill="#8B949E"> (last 365d)</tspan></text>
+<text class="tm-t" x="184" y="78" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">12,738</tspan><tspan fill="#8B949E"> (last 365d)</tspan></text>
 <text class="tm-t" x="46" y="102" font-size="14" fill="#8B949E">streak</text>
 <text class="tm-t" x="168" y="102" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="102" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">20d</tspan><tspan fill="#8B949E"> current</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">52d</tspan><tspan fill="#8B949E"> best</tspan></text>
+<text class="tm-t" x="184" y="102" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">21d</tspan><tspan fill="#8B949E"> current</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">54d</tspan><tspan fill="#8B949E"> best</tspan></text>
 <text class="tm-t" x="46" y="126" font-size="14" fill="#8B949E">commits</text>
 <text class="tm-t" x="168" y="126" font-size="14" fill="#6E7681">:</text>
-<text class="tm-t" x="184" y="126" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">7,334</tspan><tspan fill="#8B949E"> (yr)</tspan></text>
+<text class="tm-t" x="184" y="126" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">8,030</tspan><tspan fill="#8B949E"> (yr)</tspan></text>
 <text class="tm-t" x="46" y="150" font-size="14" fill="#8B949E">stars · repos</text>
 <text class="tm-t" x="168" y="150" font-size="14" fill="#6E7681">:</text>
 <text class="tm-t" x="184" y="150" font-size="14" fill="#E6EDF3"><tspan fill="#E6EDF3">7</tspan><tspan fill="#6E7681"> · </tspan><tspan fill="#E6EDF3">25</tspan></text>
@@ -55,8 +55,8 @@
 <text class="tm-t" x="854" y="88" font-size="11" fill="#6E7681" text-anchor="end">49.4%</text>
 <text class="tm-t" x="470" y="108" font-size="12" fill="#C9D1D9">Python</text>
 <rect x="584" y="101" width="222" height="6" rx="3" fill="#1C2433"/>
-<rect x="584" y="101" width="45" height="6" rx="3" fill="#34D399" fill-opacity="0.85"/>
-<text class="tm-t" x="854" y="108" font-size="11" fill="#6E7681" text-anchor="end">20.3%</text>
+<rect x="584" y="101" width="46" height="6" rx="3" fill="#34D399" fill-opacity="0.85"/>
+<text class="tm-t" x="854" y="108" font-size="11" fill="#6E7681" text-anchor="end">20.5%</text>
 <text class="tm-t" x="470" y="128" font-size="12" fill="#C9D1D9">C#</text>
 <rect x="584" y="121" width="222" height="6" rx="3" fill="#1C2433"/>
 <rect x="584" y="121" width="31" height="6" rx="3" fill="#34D399" fill-opacity="0.7"/>
@@ -68,17 +68,17 @@
 <text class="tm-t" x="470" y="168" font-size="12" fill="#C9D1D9">HTML</text>
 <rect x="584" y="161" width="222" height="6" rx="3" fill="#1C2433"/>
 <rect x="584" y="161" width="6" height="6" rx="3" fill="#34D399" fill-opacity="0.42"/>
-<text class="tm-t" x="854" y="168" font-size="11" fill="#6E7681" text-anchor="end">2.6%</text>
+<text class="tm-t" x="854" y="168" font-size="11" fill="#6E7681" text-anchor="end">2.5%</text>
 <text class="tm-t" x="470" y="188" font-size="12" fill="#C9D1D9">JavaScript</text>
 <rect x="584" y="181" width="222" height="6" rx="3" fill="#1C2433"/>
 <rect x="584" y="181" width="6" height="6" rx="3" fill="#34D399" fill-opacity="0.3"/>
-<text class="tm-t" x="854" y="188" font-size="11" fill="#6E7681" text-anchor="end">2%</text>
+<text class="tm-t" x="854" y="188" font-size="11" fill="#6E7681" text-anchor="end">1.9%</text>
 
 <!-- bottom strip: 52-week contribution sparkline -->
 <line x1="46" y1="256" x2="854" y2="256" stroke="#1C2433" stroke-width="1"/>
-<polygon id="tm-spark-area" points="46,255.9 61.84,255.63 77.69,254.41 93.53,254.8 109.37,254.66 125.22,252.99 141.06,252.6 156.9,254.27 172.75,250.24 188.59,250.93 204.43,246.57 220.27,250.76 236.12,254.08 251.96,255.38 267.8,254.64 283.65,255.42 299.49,254.84 315.33,253.01 331.18,254.84 347.02,254 362.86,251.96 378.71,254.02 394.55,252.84 410.39,252.02 426.24,254.47 442.08,254.23 457.92,255.42 473.76,254.78 489.61,251.61 505.45,255.83 521.29,255.92 537.14,256 552.98,255.94 568.82,255.3 584.67,255.22 600.51,255.26 616.35,251.21 632.2,249.98 648.04,251.52 663.88,255.34 679.73,253.73 695.57,250.95 711.41,248.97 727.25,235.68 743.1,246.76 758.94,218 774.78,236.53 790.63,228.34 806.47,252.45 822.31,248.28 838.16,244.26 854,251.01 854,256 46,256" fill="rgba(52,211,153,0.14)"/>
-<polyline id="tm-spark-line" points="46,255.9 61.84,255.63 77.69,254.41 93.53,254.8 109.37,254.66 125.22,252.99 141.06,252.6 156.9,254.27 172.75,250.24 188.59,250.93 204.43,246.57 220.27,250.76 236.12,254.08 251.96,255.38 267.8,254.64 283.65,255.42 299.49,254.84 315.33,253.01 331.18,254.84 347.02,254 362.86,251.96 378.71,254.02 394.55,252.84 410.39,252.02 426.24,254.47 442.08,254.23 457.92,255.42 473.76,254.78 489.61,251.61 505.45,255.83 521.29,255.92 537.14,256 552.98,255.94 568.82,255.3 584.67,255.22 600.51,255.26 616.35,251.21 632.2,249.98 648.04,251.52 663.88,255.34 679.73,253.73 695.57,250.95 711.41,248.97 727.25,235.68 743.1,246.76 758.94,218 774.78,236.53 790.63,228.34 806.47,252.45 822.31,248.28 838.16,244.26 854,251.01" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="867" stroke-dashoffset="0"/>
-<text class="tm-t" x="46" y="276" font-size="10.5" fill="#6E7681">12,035 contributions · last sync 2026-12-29 · auto-refreshed daily</text>
+<polygon id="tm-spark-area" points="46,255.9 61.84,255.63 77.69,254.41 93.53,254.8 109.37,254.66 125.22,252.99 141.06,252.6 156.9,254.27 172.75,250.24 188.59,250.93 204.43,246.57 220.27,250.76 236.12,254.08 251.96,255.38 267.8,254.64 283.65,255.42 299.49,254.84 315.33,253.01 331.18,254.84 347.02,254 362.86,251.96 378.71,254.02 394.55,252.84 410.39,252.02 426.24,254.47 442.08,254.23 457.92,255.42 473.76,254.78 489.61,251.61 505.45,255.83 521.29,255.92 537.14,256 552.98,255.94 568.82,255.3 584.67,255.22 600.51,255.26 616.35,251.21 632.2,249.98 648.04,251.52 663.88,255.34 679.73,253.52 695.57,249.05 711.41,248.84 727.25,235.04 743.1,246.76 758.94,218 774.78,236.53 790.63,228.25 806.47,251.54 822.31,246.22 838.16,237.35 854,249.34 854,256 46,256" fill="rgba(52,211,153,0.14)"/>
+<polyline id="tm-spark-line" points="46,255.9 61.84,255.63 77.69,254.41 93.53,254.8 109.37,254.66 125.22,252.99 141.06,252.6 156.9,254.27 172.75,250.24 188.59,250.93 204.43,246.57 220.27,250.76 236.12,254.08 251.96,255.38 267.8,254.64 283.65,255.42 299.49,254.84 315.33,253.01 331.18,254.84 347.02,254 362.86,251.96 378.71,254.02 394.55,252.84 410.39,252.02 426.24,254.47 442.08,254.23 457.92,255.42 473.76,254.78 489.61,251.61 505.45,255.83 521.29,255.92 537.14,256 552.98,255.94 568.82,255.3 584.67,255.22 600.51,255.26 616.35,251.21 632.2,249.98 648.04,251.52 663.88,255.34 679.73,253.52 695.57,249.05 711.41,248.84 727.25,235.04 743.1,246.76 758.94,218 774.78,236.53 790.63,228.25 806.47,251.54 822.31,246.22 838.16,237.35 854,249.34" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="872" stroke-dashoffset="0"/>
+<text class="tm-t" x="46" y="276" font-size="10.5" fill="#6E7681">12,738 contributions · last sync 2026-12-30 · auto-refreshed daily</text>
 </g>
 
 <!-- border -->
